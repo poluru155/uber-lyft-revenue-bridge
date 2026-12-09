@@ -1,0 +1,37 @@
+{
+  "period": {"prior": "Q4 2024", "current": "Q4 2025"},
+  "companies": {
+    "Uber": {
+      "customer_metric": "Monthly Active Platform Consumers (MAPCs), millions",
+      "customers": {"prior": 171, "current": 202},
+      "revenue_musd": {"prior": 11959, "current": 14366},
+      "gross_bookings_musd": {"prior": 44197, "current": 54140},
+      "source": {
+        "document": "Uber Announces Results for Fourth Quarter and Full Year 2025 (Feb 4, 2026)",
+        "url": "https://www.businesswire.com/news/home/20260204947622/en/Uber-Announces-Results-for-Fourth-Quarter-and-Full-Year-2025",
+        "rows_as_printed": [
+          "Monthly Active Platform Consumers (MAPCs) | 171 | 202 | 18 %",
+          "Gross Bookings | $ 44,197 | $ 54,140 | 22 % | 22 %",
+          "Revenue | $ 11,959 | $ 14,366 | 20 % | 19 %"
+        ]
+      }
+    },
+    "Lyft": {
+      "customer_metric": "Active Riders (unique riders in the quarter), millions",
+      "customers": {"prior": 24.7, "current": 29.2},
+      "revenue_musd": {"prior": 1550.3, "current": 1592.7},
+      "gross_bookings_musd": {"prior": 4278.9, "current": 5074.2},
+      "revenue_adjustment_musd": 168,
+      "revenue_adjustment_note": "Q4 2025 revenue includes a $168 million impact from certain legal, tax, and regulatory reserve changes and settlements.",
+      "source": {
+        "document": "Lyft Reports Record Q4 and Full-Year 2025 Results (Feb 10, 2026), Exhibit 99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1759509/000162828026006817/lyft-2025x12x31pressreleas.htm",
+        "rows_as_printed": [
+          "Active Riders | 29.2 | 28.7 | 24.7   (columns: Dec 31 2025 | Sep 30 2025 | Dec 31 2024)",
+          "Revenue | $ 1,592.7 | 1,685.2 | 1,550.3 | 6,316.3 | 5,786.0   (in $ millions)",
+          "Gross Bookings | $ 5,074.2 | 4,780.4 | 4,278.9 | 18,507.0 | 16,099.4   (in $ millions)"
+        ]
+      }
+    }
+  }
+}
