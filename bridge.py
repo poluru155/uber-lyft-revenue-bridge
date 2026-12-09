@@ -14,7 +14,9 @@ def bridge(company, adjusted=False):
     s0, s1 = r0 / c0, r1 / c1
     volume, spend = (c1 - c0) * s0, (s1 - s0) * c1
     assert abs(r0 + volume + spend - r1) < 1e-6, "bridge must tie to revenue"
-    return {"r0": r0, "r1": r1, "c0": c0, "c1": c1, "s0": s0, "s1": s1, "volume": volume, "spend": spend}
+    return {"r0": r0, "r1": r1, "c0": c0, "c1": c1, "s0": s0, "s1": s1, "volume": volume, "spend": spend,
+            # same effects as % of prior-year revenue, so companies of different size share one scale
+            "volume_pct": volume / r0 * 100, "spend_pct": spend / r0 * 100}
 
 
 def _pair(prior, current):

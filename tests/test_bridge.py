@@ -38,6 +38,16 @@ class BridgeTests(unittest.TestCase):
         self.assertLess(b["spend"], 0)
         self.assertAlmostEqual(b["spend"], -72.0, places=1)
 
+    def test_percent_of_baseline_effects_sum_to_revenue_growth(self):
+        for name, c in DATA.items():
+            b = bridge(c)
+            growth = c["revenue_musd"]["current"] / c["revenue_musd"]["prior"] - 1
+            self.assertAlmostEqual(b["volume_pct"] + b["spend_pct"], growth * 100, places=6, msg=name)
+
+    def test_percent_values_make_both_companies_comparable(self):
+        self.assertAlmostEqual(bridge(DATA["Uber"])["volume_pct"], 18.1, places=1)
+        self.assertAlmostEqual(bridge(DATA["Lyft"])["spend_pct"], -15.5, places=1)
+
 
 if __name__ == "__main__":
     unittest.main()

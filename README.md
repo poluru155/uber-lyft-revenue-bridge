@@ -1,5 +1,7 @@
 # Uber vs Lyft: Q4 2025 revenue bridge
 
+**Live page:** https://poluru155.github.io/uber-lyft-revenue-bridge/  (interactive; click "Inspect numbers" on either chart)
+
 One-slide comparison of two ride-hailing competitors, built only from their own earnings releases.
 Each company's change in revenue (Q4 2025 vs Q4 2024) is split into:
 
@@ -37,10 +39,17 @@ a $168M reduction from legal, tax and regulatory reserve changes; excluding it t
 
 Exact input rows as printed are in `data/inputs.json`.
 
+## How it is built
+
+- One clear takeaway in the title; the same chart form and the same scale (% of Q4 2024 revenue) for both companies.
+- Evidence stays close: each chart opens its inputs, calculation, check and source rows; the slide carries an inputs table and numbered citations.
+- Ends with a question to ask next.
+
 ## Run
 
 ```sh
 pip install -r requirements.txt
 python -m unittest discover -s tests
-python build_slide.py      # writes output/*.pdf and output/cover.png
+python build_slide.py      # writes output/*.pdf, slide.png and cover.png
+python build_site.py       # writes docs/ (GitHub Pages)
 ```
